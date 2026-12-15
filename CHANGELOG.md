@@ -1,8 +1,14 @@
 # Changelog
 
-## Unreleased
+## v1.4.0 — 2026-12-15
 
-- Cite [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) for conditional quantum compatibility and [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) for the compact top-form criterion. Link the publisher supplement and retain earlier version identifiers.
+This documentation snapshot links the two open-access articles in *Reports in Advances of Physical Sciences* and explains which result to cite.
+
+- Cite [RAPS 2650015](https://doi.org/10.1142/S2424942426500155) for the conditional source criterion in compact top-form sectors.
+- Cite [RAPS 2650020](https://doi.org/10.1142/S2424942426500209) for the conditional implementation in perturbative gravity and the two-loop scalar–gravity calculation.
+- Follow the [replay guide](docs/17_provenance_typed_source_law.md#reproduce-the-journal-calculations) to use the [publisher’s supplement and code](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209).
+- Import both citations in [BibTeX](citations/Johansson-RAPS-2026.bib) or [RIS](citations/Johansson-RAPS-2026.ris).
+- Preserve the [September preprint](https://doi.org/10.5281/zenodo.22687033), original v1 registration and earlier programme records with their own dates and scope.
 
 ## v1.3.0 — 2026-10-07
 

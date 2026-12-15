@@ -7,8 +7,8 @@ authors:
     given-names: Germund
     orcid: "https://orcid.org/0009-0009-7987-9620"
     affiliation: "Independent researcher, Switzerland"
-version: "1.3.0"
-date-released: "2026-10-07"
+version: "1.4.0"
+date-released: "2026-12-15"
 repository-code: "https://github.com/gcv-framework/gcv-vacuum-energy"
 url: "https://github.com/gcv-framework/gcv-vacuum-energy"
 abstract: "GCV navigation, citation and provenance index. The two journal articles, preprint versions, dated programme classifications and application records have distinct scopes."
