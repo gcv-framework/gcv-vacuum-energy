@@ -2,13 +2,13 @@
 
 This table gives the conceptual dependency order. It is not a proof; it is a navigation map.
 
-## Current source and application map — 30 September 2026
+## Current source and application map — 15 December 2026
 
 | Lane | Record or layer | Current role |
 |---|---|---|
 | Earlier-record classification | [July Programme Status Note](https://doi.org/10.5281/zenodo.21671960) | Classifies earlier records; no new science. September source developments have their own records. |
 | Published local theorem | [Source Assignment](../docs/19_source_assignment.md), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) | Conditional H01-H04 local source split and Einstein-form landing. |
-| Quantum implementation | [Source Law v4.1](../docs/17_provenance_typed_source_law.md), [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) | Conditional local compatibility at separately fixed finite loop/EFT orders under supplied source/reference/geometric inputs; not a prerequisite for the published local theorem. |
+| Quantum implementation | [Conditional quantum compatibility](../docs/17_provenance_typed_source_law.md), [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) | Separately fixed finite loop and EFT orders with supplied inputs. The earlier [preprint](https://doi.org/10.5281/zenodo.22687033) retains its own scope. |
 | Geometric ontology | Geometric `Lambda_eff`; independent geometric inputs in Source Law | The physical realization and value/sign selection remain open. Retained gravitational/mixed terms remain physical; archived `K=1968` is `K_arch`. |
 | Downstream applications | Application-specific records | Retain their separate scopes and require their own source, occurrence, and response derivations; the source law does not establish them automatically. |
 

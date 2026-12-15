@@ -2,18 +2,18 @@
 
 This file is the dependency route for the GCV programme. It is not a new scientific claim; it indexes the existing DOI and OSF records.
 
-## Current reading — 30 September 2026
+## Current reading — 15 December 2026
 
-Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the combined current view. The [July Programme Status Note](https://doi.org/10.5281/zenodo.21671960) continues to classify earlier records; the September publication and Source Law developments are supported by their own records. Historical titles, dates, DOI relations and registrations are preserved.
+Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the combined current view. The [July Programme Status Note](https://doi.org/10.5281/zenodo.21671960) continues to classify earlier records; both publications are supported by their own records. Historical titles, dates, DOI relations and registrations are preserved.
 
 - [Source Assignment](docs/19_source_assignment.md), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155), is the published conditional local source-split theorem.
-- [Source Law v4.1](docs/17_provenance_typed_source_law.md), [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033), is the current preprint on quantum implementation and compatibility under supplied fixed-reference and geometric inputs, at separately fixed finite loop/EFT orders.
+- [Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity](https://doi.org/10.1142/S2424942426500209), RAPS 2650020, gives the conditional quantum construction. See the [reader guide](docs/17_provenance_typed_source_law.md) and [earlier v4.1 preprint](https://doi.org/10.5281/zenodo.22687033).
 - [Original Source Law v1](https://doi.org/10.5281/zenodo.21590693) preserves its 26 July 2026 disclosure and provenance.
 - Governance-UV/CFI remains superseded as the radiative-stability foundation and response anchor. The July classifications for value/sign and downstream applications remain in force.
 
 ## Core route
 
-Published Source Assignment supplies the conditional local source split and Einstein-form landing. Source Law v4.1 studies the additional supplied source/input rule and its local quantum implementation; it does not amend the published article or redefine H04. Downstream applications require their own source, occurrence and response derivations.
+Published Source Assignment supplies the conditional local source split and Einstein-form landing. Article 2650020 studies the additional supplied source/input rule and its local quantum implementation; it does not amend the published article or redefine H04. Downstream applications require their own source, occurrence and response derivations.
 
 The earlier Governance Bridge and Governance Route / Gate Architecture remain historical organizational records. Their gate labels do not establish current downstream physical closure.
 
@@ -23,7 +23,7 @@ The earlier Governance Bridge and Governance Route / Gate Architecture remain hi
 |---|---|---|
 | Earlier-record classification | Dated July classification; no new science or later v4.1 results. | [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960) |
 | Published Source Assignment | Conditional H01-H04 local source split and Einstein-form landing. | [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) · [website](https://johansson.digital/additional-papers/source-assignment) |
-| Source Law v4.1 | Conditional local quantum implementation at separately fixed finite loop/EFT orders; supplied source and geometric inputs, retained gravity/mixed terms, matched-input EFT equivalence. | [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) · [website](https://johansson.digital/additional-papers/provenance-typed-source-law) |
+| Published quantum compatibility | Conditional local implementation at separately fixed finite loop and EFT orders. The two-loop example treats a scalar coupled to gravity. | [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) |
 | Governance bridge | Historical source-assignment architecture and priority record; its broader branch-relabeling language is not strict fixed-branch no-transfer. | Governance Bridge Law: [10.5281/zenodo.19676381](https://doi.org/10.5281/zenodo.19676381) |
 | Governance route / gate architecture | Historical organizational map from the IR backbone through candidate gates; it does not validate present closure of those gates. | Governance Route / Gate Architecture: [10.5281/zenodo.19874411](https://doi.org/10.5281/zenodo.19874411) |
 | GR-exact branch | Flux-fixed local Einstein equation and branch-scoped source assignment. | GR-exact backbone / radiative-stability backbone: [10.5281/zenodo.18144371](https://doi.org/10.5281/zenodo.18144371)<br>Gravity in GCV role map: [10.5281/zenodo.20118448](https://doi.org/10.5281/zenodo.20118448) |
@@ -39,7 +39,7 @@ The earlier Governance Bridge and Governance Route / Gate Architecture remain hi
 
 ## Canonical included records
 
-Source Law retains its first-version DOI/date while pointing to v4.1 for current work. Its listed OSF project/registration identify original v1 provenance, not a v4.1 registration.
+The inventory preserves the original Source Law DOI and date. Its OSF links document v1. The [September preprint](https://doi.org/10.5281/zenodo.22687033) and journal article each have separate records.
 
 | ID | Module | Priority | Concept DOI | First version DOI/date | Current DOI/date | OSF backup | OSF registration |
 |---:|---|---|---|---|---|---|---|

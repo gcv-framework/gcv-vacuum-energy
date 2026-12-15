@@ -4,11 +4,11 @@ Use this repository as a route-map and citation/provenance index, not as a repla
 
 ## Current status
 
-Start with [Source Assignment](19_source_assignment.md), the published RAPS article, and [Source Law](17_provenance_typed_source_law.md), the current v4.1 preprint on quantum implementation and compatibility. [CURRENT_STATUS.md](../CURRENT_STATUS.md) combines those records with the earlier-record classifications in the [July Programme Status Note](18_programme_status_note.md).
+Start with [Source Assignment](19_source_assignment.md) for the local criterion and [Conditional quantum compatibility](17_provenance_typed_source_law.md) for the perturbative implementation. [Current status](../CURRENT_STATUS.md) distinguishes both articles from the [July classifications](18_programme_status_note.md).
 
 The published local theorem is conditional on H01-H04. Within that class, the exact spacetime-constant vacuum zero mode is excluded from primitive local stress and the fixed-sector local equation has Einstein form. Ordinary local excitations gravitate normally.
 
-Source Law v4.1 studies an additional supplied source/input rule, one complete-theory matter reference and independent geometric data. It gives conditional local compatibility at each separately fixed finite loop and EFT order, including scoped perturbative-gravity results. Finite normalization is equivalent to ordinary EFT at matched inputs; the source selector and observed cosmological constant are not derived.
+The calculation follows a massive scalar coupled to gravity through two loops. The local construction assumes a fixed matter reference, a prescribed source rule, independent gravitational inputs, anomaly restoration and matching. Loop and effective field theory (EFT) orders are each fixed and finite. Pure gravitational and genuinely mixed terms remain. At matched physical inputs the result agrees with ordinary EFT. Application to the interacting Standard Model remains conditional. The construction does not derive the physical selector, predict the observed cosmological constant or yield a new observable prediction.
 
 Governance-UV/CFI remains superseded as the radiative-stability foundation and response anchor. The July classifications for value/sign, baryogenesis, matter-shell, growth, lensing, transients and DESI remain in force; see the current-status page for each scope.
 
@@ -16,7 +16,7 @@ Governance-UV/CFI remains superseded as the radiative-stability foundation and r
 
 1. Read the [README](../README.md) and [Current Scientific Status](../CURRENT_STATUS.md).
 2. Read [Source Assignment](19_source_assignment.md) for the published theorem and citation.
-3. Read [Source Law](17_provenance_typed_source_law.md) for v4.1's implementation, limits and original v1 provenance.
+3. Read [Conditional quantum compatibility](17_provenance_typed_source_law.md) for the calculation, assumptions and preprint history.
 4. Use the [Route Map](../ROUTE_MAP.md) and [July Programme Status Note](18_programme_status_note.md) to place earlier records.
 5. Use the [Citation Guide](../CITATION.md) and [Provenance Map](../PROVENANCE.md) for exact citation and timestamp attribution.
 
@@ -24,7 +24,8 @@ Governance-UV/CFI remains superseded as the radiative-stability foundation and r
 
 - Published Source Assignment: *Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability*, RAPS 10, 2650015 (2026), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155)
 - Programme Status and Supersession Note: [version DOI 10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960); [concept DOI 10.5281/zenodo.21671959](https://doi.org/10.5281/zenodo.21671959)
-- Source Law current v4.1: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033); concept [10.5281/zenodo.21590692](https://doi.org/10.5281/zenodo.21590692)
+- Published quantum result: [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209)
+- Earlier Source Law v4.1.0: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) · [version history](https://doi.org/10.5281/zenodo.21590692)
 - Source Law original v1, 26 July 2026: [10.5281/zenodo.21590693](https://doi.org/10.5281/zenodo.21590693); [original OSF project](https://osf.io/pvhyz/overview); [frozen v1 registration](https://osf.io/t4c92/overview)
 - Historical Governance Bridge Law: [10.5281/zenodo.19676381](https://doi.org/10.5281/zenodo.19676381)
 - Historical Governance Route / Gate Architecture: [10.5281/zenodo.19874411](https://doi.org/10.5281/zenodo.19874411)
@@ -61,14 +62,14 @@ The exterior no-hair record is current within its connected, membrane-free, fixe
 
 ## Core ontology
 
-Published Source Assignment establishes the conditional local source split and GR-exact landing. Source Law v4.1 studies the additional source/input rule and its quantum implementation. Ordinary local matter and retained gravitational/mixed contributions remain physical. Downstream applications require their own derivations.
+Published Source Assignment establishes the conditional local source split and GR-exact landing. Article 2650020 studies the additional source/input rule and its quantum implementation. Ordinary local matter and retained gravitational/mixed contributions remain physical. Downstream applications require their own derivations.
 
 ## Citation rule
 
 Use the most specific DOI:
 
 - cite the published RAPS article, [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155), for the conditional local source-split theorem;
-- cite Source Law v4.1, [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033), for the current implementation and compatibility result;
+- cite [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) for the quantum implementation and [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) for the specific earlier preprint,
 - cite original v1, [10.5281/zenodo.21590693](https://doi.org/10.5281/zenodo.21590693), for that version's content and original provenance;
 - cite the Governance Bridge and Governance Route / Gate Architecture only for their historical architecture and priority records;
 - cite the CCP synthesis only for its historical programme-level formulation;

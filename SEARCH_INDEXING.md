@@ -2,9 +2,9 @@
 
 This repository is intended to be a public navigation layer for GCV.
 
-## Current-status indexing rule — 30 September 2026
+## Current-status indexing rule — 15 December 2026
 
-Search descriptions should distinguish the published Source Assignment article, the current Source Law preprint, original provenance and historical/conditional/superseded records. Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the current overview and the [July Programme Status Note](https://doi.org/10.5281/zenodo.21671960) for its classifications of earlier work. Preserve original titles and dates; do not backdate later results.
+Search descriptions should distinguish both journal articles, the earlier preprint, original provenance and historical/conditional/superseded records. Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the current overview and the [July Programme Status Note](https://doi.org/10.5281/zenodo.21671960) for its classifications of earlier work. Preserve original titles and dates; do not backdate later results.
 
 ## Recommended linking pattern
 
@@ -18,13 +18,13 @@ Search descriptions should distinguish the published Source Assignment article, 
 ```text
 Source Assignment is the published conditional H01-H04 local source-split theorem: within its admitted class, the exact spacetime-constant vacuum zero mode is excluded from primitive local stress, while ordinary local excitations gravitate normally.
 
-Source Law v4.1 is the current preprint on quantum implementation and compatibility in the Standard Model with perturbative gravity. It supplies a conditional local implementation at separately fixed finite loop and EFT orders, given a selected complete-theory matter reference, the source/input rule and independent geometric data. Independent gravitational and genuinely mixed terms remain retained. Finite normalization is equivalent to ordinary EFT at matched renormalized inputs.
+RAPS 2650020 covers conditional quantum compatibility in perturbative gravity. The calculation follows a massive scalar coupled to gravity through two loops. The local construction assumes a fixed matter reference, a prescribed source rule, independent gravitational inputs, anomaly restoration and matching. Loop and effective field theory (EFT) orders are each fixed and finite. Pure gravitational and genuinely mixed terms remain. At matched physical inputs the result agrees with ordinary EFT. Application to the interacting Standard Model remains conditional.
 ```
 
 ## Published Source Assignment metadata
 
 ```text
-Title: Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability
+Title: Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability
 Author: Germund Johansson
 Journal: Reports in Advances of Physical Sciences
 Volume: 10
@@ -35,7 +35,22 @@ DOI: 10.1142/S2424942426500155
 Website: https://johansson.digital/additional-papers/source-assignment
 ```
 
-## Source Law — current v4.1 metadata
+## Published quantum compatibility metadata
+
+```text
+Title: Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity
+Author: Germund Johansson
+Journal: Reports in Advances of Physical Sciences
+Volume: 10
+Article: 2650020
+Published online: 2026-12-12
+Year: 2026
+DOI: 10.1142/S2424942426500209
+Website: https://johansson.digital/additional-papers/provenance-typed-source-law
+Supplement: https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209
+```
+
+## September preprint metadata
 
 ```text
 Title: Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity
@@ -48,7 +63,7 @@ Concept DOI: 10.5281/zenodo.21590692
 Website: https://johansson.digital/additional-papers/provenance-typed-source-law
 ```
 
-Use the current title/DOI for the current Source Law page. Its main manuscript, S1 and reproducibility programs are supplied by the v4.1 archive. Archive preparation dates are not publication dates.
+Keep the original preprint title and DOI with the September record. Use only the journal title and DOI in the primary citation fields on the quantum article page.
 
 ## Source Law — original v1 provenance metadata
 
@@ -76,7 +91,7 @@ Governance Bridge architecture: 10.5281/zenodo.19676381
 Governance-UV/CFI, superseded as radiative-stability foundation: 10.5281/zenodo.20103850
 ```
 
-The published article, current preprint and original disclosure are distinct citation targets. The July status note does not provide the later September results.
+Keep the two journal articles separately citable. Retain the distinct preprint citations and original disclosure dates.
 
 ## Lambda value/sign source-assignment bundle indexing block
 

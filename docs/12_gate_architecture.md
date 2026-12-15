@@ -1,6 +1,6 @@
 # Governance Route / Gate Architecture
 
-> **Current navigation — 30 September 2026:** Historical organizational and claim-boundary ledger. Archived `closed`, `pass` and `closeout` labels do not establish current physical closure of downstream gates. The record does not prove the [published Source Assignment theorem](19_source_assignment.md) or the [Source Law v4.1 implementation](17_provenance_typed_source_law.md). The [July classification](18_programme_status_note.md) remains unchanged.
+> **Current navigation — 15 December 2026:** Historical organizational and claim-boundary ledger. Archived `closed`, `pass` and `closeout` labels do not establish current physical closure of downstream gates. The record does not prove the [published Source Assignment theorem](19_source_assignment.md) or the [quantum compatibility result](17_provenance_typed_source_law.md). The [July classification](18_programme_status_note.md) remains unchanged.
 
 ## Role
 

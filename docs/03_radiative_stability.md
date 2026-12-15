@@ -1,6 +1,6 @@
 # GR-exact backbone / radiative-stability backbone
 
-> **Current navigation — 30 September 2026:** Historical/supporting radiative-stability record. Its local Einstein-form equation survives. Current source results are documented by the [published Source Assignment article](19_source_assignment.md) and [Source Law v4.1](17_provenance_typed_source_law.md). The [July status classification](18_programme_status_note.md) remains unchanged.
+> **Current navigation — 15 December 2026:** Historical/supporting radiative-stability record. Its local Einstein-form equation survives. Current source results are documented by the [published Source Assignment article](19_source_assignment.md) and [the quantum compatibility article](17_provenance_typed_source_law.md). The [July status classification](18_programme_status_note.md) remains unchanged.
 
 ## Role
 

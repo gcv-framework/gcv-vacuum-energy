@@ -1,6 +1,6 @@
 # Full Governance-UV existence proof / CFI 6.2 benchmark mapping
 
-> **Current navigation — 30 September 2026:** Historical Governance-UV / CFI Section 6.2 record, superseded as the radiative-stability foundation and response-production anchor. Use [Source Assignment](19_source_assignment.md) and [Source Law v4.1](17_provenance_typed_source_law.md) for the current source results and their separate scopes. The [July classification](18_programme_status_note.md) remains unchanged.
+> **Current navigation — 15 December 2026:** Historical Governance-UV / CFI Section 6.2 record, superseded as the radiative-stability foundation and response-production anchor. Use [Source Assignment](19_source_assignment.md) and [the quantum compatibility article](17_provenance_typed_source_law.md) for the current source results and their separate scopes. The [July classification](18_programme_status_note.md) remains unchanged.
 
 ## Role
 

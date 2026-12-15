@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Cite [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) for conditional quantum compatibility and [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) for the compact top-form criterion. Link the publisher supplement and retain earlier version identifiers.
+
 ## v1.3.0 — 2026-10-07
 
 This release packages the repository synchronization committed on 30 September 2026.
