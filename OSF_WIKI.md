@@ -4,13 +4,17 @@ This repository file is a reusable text template for editable OSF project wikis.
 
 GCV is a flux-fixed GR framework in which the strictly spacetime-constant vacuum zero mode is excluded from retained local stress, ordinary local excitations remain in the local stress-energy tensor, and `Lambda_eff` is retained as a geometric branch constant rather than local vacuum matter. The physical compact/flux-to-`Lambda_eff` realization and selection map remains open.
 
-## Current status — 30 September 2026
+## Current status — 15 December 2026
 
-The **GCV Programme Status and Supersession Note**, [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960), supplies the dated **29 July 2026 classification of earlier records**. It reports no new science and leaves earlier files, dates and registrations unchanged. September source developments are supported by their own records.
+The **GCV Programme Status and Supersession Note**, [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960), supplies the dated **29 July 2026 classification of earlier records**. It reports no new science and leaves earlier files, dates and registrations unchanged. Later results are supported by their own records.
 
 **Source Assignment** is published in *Reports in Advances of Physical Sciences* 10, 2650015 (2026), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155). It is the conditional H01-H04 local source-split theorem. [Website](https://johansson.digital/additional-papers/source-assignment).
 
-**Source Law v4.1** is the current author preprint, *Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity*, [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033). It constructs a conditional local quantum implementation under supplied reference/source/geometric inputs at separately fixed finite loop and EFT orders. Independent gravitational and genuinely mixed contributions remain retained. Finite normalization is equivalent to ordinary EFT at matched inputs. [Website](https://johansson.digital/additional-papers/provenance-typed-source-law).
+Germund Johansson, [Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity](https://doi.org/10.1142/S2424942426500209), *Reports in Advances of Physical Sciences* **10**, 2650020 (2026). The paper shows how to implement a supplied source rule in perturbative gravity and works through a two-loop scalar–gravity example. The fixed matter reference and independent gravitational inputs are supplied. The construction does not derive the physical selector, predict the observed cosmological constant or yield a new observable prediction.
+
+[Publisher supplement](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209) · [S1 (PDF)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm01.pdf) · [Calculation code (ZIP)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm02.zip)
+
+**Earlier preprint** — [Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity](https://doi.org/10.5281/zenodo.22687033) (Zenodo v4.1.0, 10 September 2026). Cite this version for its own text, calculations and files.
 
 **Original Source Law v1**, [10.5281/zenodo.21590693](https://doi.org/10.5281/zenodo.21590693), preserves the 26 July 2026 disclosure. Its [original OSF project](https://osf.io/pvhyz/overview) and [frozen v1 registration](https://osf.io/t4c92/overview) belong to that version, not the later v4.1 calculations or proofs. The family [concept DOI](https://doi.org/10.5281/zenodo.21590692) remains the evolving-record link.
 

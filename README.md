@@ -4,13 +4,17 @@
 
 GCV studies a conditional source assignment in flux-fixed GR: within the admitted class, the exact spacetime-constant vacuum zero mode is excluded from primitive local stress, ordinary local excitations gravitate normally, and `Lambda_eff` is a geometric branch label. The physical branch realization and value/sign selection remain open.
 
-## Current scientific status — 30 September 2026
+## Current scientific status — 15 December 2026
 
-**[Source Assignment](docs/19_source_assignment.md)** is published in *Reports in Advances of Physical Sciences* **10**, 2650015 (2026), DOI [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155). It is the conditional H01-H04 local source-split theorem.
+**[Source Assignment](docs/19_source_assignment.md)** — Germund Johansson, [Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability](https://doi.org/10.1142/S2424942426500155), *Reports in Advances of Physical Sciences* **10**, 2650015 (2026). This paper gives the conditional H01–H04 criterion for assigning the exact vacuum zero mode to global flux data.
 
-**[Source Law](docs/17_provenance_typed_source_law.md)** is the separate current preprint **v4.1.0**, *Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity*, DOI [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033). It develops the conditional local quantum implementation of a supplied fixed-reference source rule at separately fixed finite loop and EFT orders. The source rule and independent geometric data remain premises; finite normalization is equivalent to ordinary EFT at matched inputs.
+**[Conditional quantum compatibility](docs/17_provenance_typed_source_law.md)** — Germund Johansson, [Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity](https://doi.org/10.1142/S2424942426500209), *Reports in Advances of Physical Sciences* **10**, 2650020 (2026).
 
-Read [CURRENT_STATUS.md](CURRENT_STATUS.md) for the combined current scope. The [Programme Status and Supersession Note](https://doi.org/10.5281/zenodo.21671960) remains the dated **29 July 2026 classification of earlier records**; it reports no new scientific result and does not document the later September developments. The [original Source Law v1](https://doi.org/10.5281/zenodo.21590693) remains the 26 July provenance record.
+The paper shows how to implement a supplied source rule in perturbative gravity and works through a two-loop scalar–gravity example. The local construction assumes a fixed matter reference, a prescribed source rule, independent gravitational inputs, anomaly restoration and matching. Loop and effective field theory (EFT) orders are each fixed and finite. Pure gravitational and genuinely mixed terms remain. At matched physical inputs the result agrees with ordinary EFT. Application to the interacting Standard Model remains conditional. The construction does not derive the physical selector, predict the observed cosmological constant or yield a new observable prediction.
+
+Both papers are open access. [Publisher supplement](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209) · [S1 (PDF)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm01.pdf) · [Calculation code (ZIP)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm02.zip) · [Citations](CITATION.md)
+
+Read [CURRENT_STATUS.md](CURRENT_STATUS.md) for the combined current scope. The [Programme Status and Supersession Note](https://doi.org/10.5281/zenodo.21671960) remains the dated **29 July 2026 classification of earlier records**; it reports no new scientific result and does not document the later journal articles. The [original Source Law v1](https://doi.org/10.5281/zenodo.21590693) remains the 26 July provenance record.
 
 Governance-UV v1.2.0 / CFI Section 6.2 remains superseded as the radiative-stability foundation and downstream response-production anchor. Full programme CCP closure and physical value/sign closure are not established. The present late-time baseline is GR+`Lambda_eff`, without an additional derived GCV growth, lensing or transient response.
 
@@ -26,15 +30,16 @@ Local matter, radiation, fields, curvature-dependent terms, shells, semiclassica
 G_{μν} + Λ_eff g_{μν} = 8πG T^loc_{μν}
 ```
 
-Within the published admitted class, `T^loc` contains ordinary local excitations and excludes the exact matter-vacuum zero mode. `Λ_eff` is the geometric branch constant, not local vacuum matter. Source Law v4.1 separately supplies one fixed complete-theory matter reference and independent geometric data; neither it nor the published theorem derives the physical branch realization or the observed value/sign of `Λ_eff`. Moving the `Λ_eff` term across the equation does not turn it into matter.
+Within the published admitted class, `T^loc` contains ordinary local excitations and excludes the exact matter-vacuum zero mode. `Λ_eff` is the geometric branch constant, not local vacuum matter. The second article assumes one fixed complete-theory matter reference and independent geometric data; neither it nor the published theorem derives the physical branch realization or the observed value/sign of `Λ_eff`. Moving the `Λ_eff` term across the equation does not turn it into matter.
 
 ## Core claim spine
 
 | Layer | Claim | Exact citation |
 |---|---|---|
-| Earlier-record classification | Dated 29 July 2026 classification of historical, conditional, superseded, quarantined and open records; no new science. September source developments are documented separately. | [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960) |
+| Earlier-record classification | Dated 29 July 2026 classification of historical, conditional, superseded, quarantined and open records; no new science. Subsequent results are documented separately. | [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960) |
 | Published Source Assignment | Conditional H01-H04 local source split; ordinary local excitations gravitate normally. | [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) |
-| Source Law — current v4.1 preprint | Conditional local quantum implementation in the Standard Model with perturbative gravity at separately fixed finite loop/EFT orders; supplied reference and geometric data, retained gravity/mixed contributions, matched-input EFT equivalence. | [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) |
+| Published quantum compatibility | Conditional local implementation at separately fixed finite loop and EFT orders. The two-loop example treats a scalar coupled to gravity. | [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) |
+| Earlier Source Law preprint | September manuscript and its own calculation package. | [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) |
 | Source Law — original v1 | Original 26 July 2026 disclosure and provenance; its timestamp applies to that version. | [10.5281/zenodo.21590693](https://doi.org/10.5281/zenodo.21590693) |
 | Historical Governance Bridge | Preserves the earlier source-assignment architecture and priority trail; its broader branch-relabeling language is not evidence for strict fixed-physical-branch no-transfer. | [10.5281/zenodo.19676381](https://doi.org/10.5281/zenodo.19676381) |
 | GR-exact landing | Local gravity lands on Einstein form with flux-fixed `Λ_eff` and local `T^loc`. | [10.5281/zenodo.18144371](https://doi.org/10.5281/zenodo.18144371) |
@@ -51,7 +56,7 @@ Use the most specific DOI for the claim being cited. Use the version DOI for an 
 
 ## Historical role of the Governance Bridge
 
-The Governance Bridge records the earlier source-assignment architecture and translates the IR GR-exact target into UV-facing admissibility language. For the published local theorem use Source Assignment; for the additional source/input rule and current quantum implementation use Source Law v4.1.
+The Governance Bridge records the earlier source-assignment architecture and translates the IR GR-exact target into UV-facing admissibility language. For the published local theorem use Source Assignment; for the additional source/input rule and current quantum implementation use RAPS 2650020.
 
 It assigns sources before solving:
 
@@ -66,7 +71,8 @@ It assigns sources before solving:
 ## Current route DOI anchors
 
 - Published Source Assignment: [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155)
-- Source Law current v4.1.0: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033)
+- Conditional quantum compatibility (RAPS 2650020): [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209)
+- Earlier Source Law preprint v4.1.0: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033)
 
 - Programme Status Note concept DOI: [10.5281/zenodo.21671959](https://doi.org/10.5281/zenodo.21671959)
 - Programme Status Note v1.0.0 version DOI: [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960)
@@ -104,7 +110,7 @@ Use the concept DOI for navigation to the evolving record family. Use the versio
 |---:|---|---|---|
 | Earlier-record status | How are earlier programme records classified? | July Programme Status and Supersession Note; current synthesis in CURRENT_STATUS.md | [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960) |
 | 1 | What is the published local source-split theorem? | Source Assignment | [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) |
-| 2 | How is a supplied source rule implemented consistently with quantum corrections? | Source Law v4.1 — quantum implementation and compatibility | [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) |
+| 2 | How can a supplied source rule be implemented under quantum corrections? | Conditional quantum compatibility in perturbative gravity | [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) |
 | Historical route | How was bridge landing organized against downstream branch viability? | Governance Bridge and Governance Route / Gate Architecture | [10.5281/zenodo.19676381](https://doi.org/10.5281/zenodo.19676381)<br>[10.5281/zenodo.19874411](https://doi.org/10.5281/zenodo.19874411) |
 | 3 | What is the GR-exact branch? | Radiative-stability backbone; Gravity in GCV role map | [10.5281/zenodo.18144371](https://doi.org/10.5281/zenodo.18144371)<br>[10.5281/zenodo.20118448](https://doi.org/10.5281/zenodo.20118448) |
 | Side audit | Does the exact constant mode become black-hole exterior hair or local core support? | Fixed-sector black-hole compatibility | [10.5281/zenodo.20473764](https://doi.org/10.5281/zenodo.20473764)<br>[10.5281/zenodo.20636356](https://doi.org/10.5281/zenodo.20636356)<br>[10.5281/zenodo.20953300](https://doi.org/10.5281/zenodo.20953300) |
@@ -122,7 +128,7 @@ Use the concept DOI for navigation to the evolving record family. Use the versio
 - [Programme Status and Supersession Note](docs/18_programme_status_note.md)
 - [Route map](ROUTE_MAP.md)
 - [Source Assignment — published RAPS article](docs/19_source_assignment.md)
-- [Source Law — current v4.1 and original v1](docs/17_provenance_typed_source_law.md)
+- [Quantum compatibility — article and preprint history](docs/17_provenance_typed_source_law.md)
 - [Governance Route / Gate Architecture](docs/12_gate_architecture.md)
 - [Gravity in GCV](docs/13_gravity_role_map.md)
 - [Lensing Sector in GCV](docs/14_lensing_sector.md)
@@ -166,10 +172,10 @@ This repository is not intended to duplicate the full PDF/source packages alread
 
 ## Current GitHub hub status
 
-This hub indexes the published Source Assignment article, the current Source Law v4.1 preprint and original v1 provenance, together with the earlier programme records.
+This hub indexes both journal articles, their distinct claims and the earlier programme records.
 
-- The RAPS article is cited by its publisher DOI, [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155).
-- The current Source Law implementation and scope are cited to v4.1, [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033); original v1 dates and registrations remain attributed to v1.
+- Cite [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) for the local criterion.
+- Cite [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) for the conditional quantum construction. Cite [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) for that earlier preprint and its files.
 - The July status classifications for Governance-UV/CFI, Lambda value/sign, downstream response, baryogenesis, matter-shell and black-hole records are preserved.
 - Historical DOI records, files, registrations, releases and priority timestamps remain unchanged.
 - GitHub remains a navigation, citation and provenance hub; full scientific packages remain in their DOI archives.

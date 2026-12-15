@@ -24,7 +24,7 @@ It is the controlling classification for the repository as of 29 July 2026. Use 
 
 ## Subsequent source developments
 
-The note retains its July date and content. For the later publication reference use [Source Assignment](19_source_assignment.md), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155); for the later quantum implementation and corrected comparisons use [Source Law v4.1](17_provenance_typed_source_law.md), [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033). The original v1 disclosure remains [10.5281/zenodo.21590693](https://doi.org/10.5281/zenodo.21590693). [CURRENT_STATUS.md](../CURRENT_STATUS.md) combines these with the note's classifications of earlier records.
+The note retains its July scope. For subsequent results see [Source Assignment](19_source_assignment.md), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155), and [Conditional quantum compatibility](17_provenance_typed_source_law.md), [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209). The [September preprint](https://doi.org/10.5281/zenodo.22687033) and [original v1](https://doi.org/10.5281/zenodo.21590693) retain their own dates. See [current status](../CURRENT_STATUS.md).
 
 ## Preservation rule
 

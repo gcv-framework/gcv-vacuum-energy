@@ -9,8 +9,9 @@ Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the current overview and cite the
 | Claim / use case | Cite this record |
 |---|---|
 | July classification and supersession status of earlier records | *GCV Programme Status and Supersession Note* — [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960) |
-| Published conditional local source-split theorem | *Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability*, RAPS 10, 2650015 (2026) — [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) |
-| Current Source Law quantum implementation and compatibility | *Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity* (v4.1.0), preprint — [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) |
+| Published conditional local source-split theorem | *Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability*, RAPS 10, 2650015 (2026) — [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155) |
+| Conditional quantum compatibility and two-loop example | *Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity*, RAPS 10, 2650020 (2026) — [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209) |
+| September preprint or its specific files | *Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity* (v4.1.0) — [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) |
 | Original Source Law disclosure, 26 July 2026 | *A provenance-typed source law for exact vacuum zero modes: All-order matter radiative stability and boundary codescent* (v1.0.0) — [10.5281/zenodo.21590693](https://doi.org/10.5281/zenodo.21590693) |
 | Historical Governance Bridge architecture | Governance Bridge Law — [10.5281/zenodo.19676381](https://doi.org/10.5281/zenodo.19676381) |
 | Historical ordered gate architecture | Governance Route / Gate Architecture — [10.5281/zenodo.19874411](https://doi.org/10.5281/zenodo.19874411) |
@@ -48,20 +49,30 @@ Johansson, G. (2026). GCV Programme Status and Supersession Note: Current author
 Use the publisher DOI for the conditional H01-H04 local source-split theorem:
 
 ```text
-Johansson, G. (2026). Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability. Reports in Advances of Physical Sciences, 10, 2650015. https://doi.org/10.1142/S2424942426500155
+Johansson, G. (2026). Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability. Reports in Advances of Physical Sciences, 10, 2650015. https://doi.org/10.1142/S2424942426500155
 ```
 
 Published online 19 September 2026. [Website](https://johansson.digital/additional-papers/source-assignment) · [Repository guide](docs/19_source_assignment.md). The Governance Bridge Zenodo record is a separate historical work, not the journal article's DOI.
 
-## Source Law — current v4.1 preprint
+## Conditional quantum compatibility · RAPS 2650020
+
+Germund Johansson, [Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity](https://doi.org/10.1142/S2424942426500209), *Reports in Advances of Physical Sciences* **10**, 2650020 (2026).
+
+The calculation follows a massive scalar coupled to gravity through two loops. The local construction assumes a fixed matter reference, a prescribed source rule, independent gravitational inputs, anomaly restoration and matching. Loop and effective field theory (EFT) orders are each fixed and finite. Pure gravitational and genuinely mixed terms remain. At matched physical inputs the result agrees with ordinary EFT. Application to the interacting Standard Model remains conditional.
+
+[Publisher supplement](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209) · [S1 (PDF)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm01.pdf) · [Calculation code (ZIP)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm02.zip) · [Scope and replay instructions](docs/17_provenance_typed_source_law.md)
+
+[Both journal citations (BibTeX)](citations/Johansson-RAPS-2026.bib) · [RIS](citations/Johansson-RAPS-2026.ris)
+
+## Earlier Source Law preprint · v4.1.0
 
 ```text
 Johansson, G. (2026). Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity (v4.1.0). Zenodo. https://doi.org/10.5281/zenodo.22687033
 ```
 
-Use v4.1 for the current implementation, calculations, corrected comparisons and conditional local compatibility statement. Its loop and EFT orders are separately fixed and finite. The source/input rule and independent geometric data are premises; independent gravitational and genuinely mixed terms remain retained. Finite normalization is equivalent to ordinary EFT at matched renormalized inputs. See [Source Law](docs/17_provenance_typed_source_law.md) for its domain and limits.
+Use this preprint citation when referring to the September text, its corrected comparisons or its own supporting files. For the published calculations, use the journal citation and publisher supplement above.
 
-- Current version DOI: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033)
+- September version DOI: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033)
 - Concept DOI for the evolving family: [10.5281/zenodo.21590692](https://doi.org/10.5281/zenodo.21590692)
 - Website: [Source Law](https://johansson.digital/additional-papers/provenance-typed-source-law)
 - Supporting material: main manuscript, S1 and reproducibility programs in the v4.1 archive.

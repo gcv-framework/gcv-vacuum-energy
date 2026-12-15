@@ -8,17 +8,25 @@ This file maps claims to their canonical DOI records. It is not a new scientific
 
 **Concept DOI:** [10.5281/zenodo.21671959](https://doi.org/10.5281/zenodo.21671959)
 
-**Role:** Classifies earlier records as of 29 July 2026, reports no new scientific result and leaves earlier files, timestamps and registrations unchanged. The September publication and Source Law v4.1 are documented separately below.
+**Role:** Classifies earlier records as of 29 July 2026, reports no new scientific result and leaves earlier files, timestamps and registrations unchanged. The two journal articles and Source Law v4.1 are documented separately below.
 
 ## Published Source Assignment
 
 **Claim:** Under H01-H04, the exact matter-vacuum zero mode is excluded from primitive local stress and the fixed-sector local equation has Einstein form, while ordinary local excitations gravitate normally. H04 is a defining operator-inventory/admissibility condition, not a microscopic UV theorem. Exact constant shifts may relabel the broader global branch relation.
 
-**Record:** *Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability*, *Reports in Advances of Physical Sciences* 10, 2650015 (2026), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155).
+**Record:** *Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability*, *Reports in Advances of Physical Sciences* 10, 2650015 (2026), [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155).
 
 **Boundary:** No universal UV completion, observed value/sign selection or derivation of the later fixed-reference source/input rule is established. See [Source Assignment](docs/19_source_assignment.md).
 
-## Source Law — current v4.1 preprint
+## Published conditional quantum compatibility
+
+**Record:** Germund Johansson, [Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity](https://doi.org/10.1142/S2424942426500209), *Reports in Advances of Physical Sciences* **10**, 2650020 (2026).
+
+**Claim:** The calculation follows a massive scalar coupled to gravity through two loops. The local construction assumes a fixed matter reference, a prescribed source rule, independent gravitational inputs, anomaly restoration and matching. Loop and effective field theory (EFT) orders are each fixed and finite. Pure gravitational and genuinely mixed terms remain. At matched physical inputs the result agrees with ordinary EFT. Application to the interacting Standard Model remains conditional.
+
+**Boundary:** The construction does not derive the physical selector, predict the observed cosmological constant or yield a new observable prediction.
+
+## Earlier preprint · Source Law v4.1.0
 
 **Claim:** Conditional local quantum implementation of a supplied source rule in the minimal three-generation Standard Model with perturbative gravity, at each separately fixed finite loop and EFT order. One complete-theory matter reference and independent geometric data are inputs. The local curvature-independent matter potential evaluated at that reference, together with its complete covariant volume family, is excluded from Einstein sourcing; phase differences, state and curvature response, independent gravitational coefficients and genuinely mixed contributions remain retained. At matched renormalized inputs, finite normalization is equivalent to ordinary EFT.
 
@@ -26,7 +34,7 @@ This file maps claims to their canonical DOI records. It is not a new scientific
 
 **Domain:** The ordinary anomaly-restoration host, sufficient counterterms, locality/infrared and full transport/matching hypotheses, a trivializable perturbative gauge/spin sector, no physical boundary, and admitted analytic invertible presentation changes. The explicit two-loop scalar–graviton example is not a full multiloop Standard-Model calculation.
 
-**Boundary:** The source/input rule and reference are premises. There is no derivation of the selector, observed cosmological constant, arbitrary-bundle interacting measure, general boundary/gluing theory or nonperturbative completion. Independent gravitational and genuinely mixed vacuum terms are not canceled. The corrected phase comparison supplies no distinct calibrated local response at matched physical parent inputs. The published Source Assignment article and its H04 condition remain separate.
+**Boundary:** The source/input rule and reference are premises. There is no derivation of the selector, observed cosmological constant, arbitrary-bundle interacting measure, general boundary/gluing theory or nonperturbative completion. Independent gravitational and genuinely mixed vacuum terms are not canceled. The corrected phase comparison supplies no distinct calibrated local response at matched physical parent inputs. Article 2650015 and its H04 condition remain separate.
 
 **Original disclosure:** Source Law v1.0.0, 26 July 2026, [10.5281/zenodo.21590693](https://doi.org/10.5281/zenodo.21590693), with [OSF project](https://osf.io/pvhyz/overview) and [frozen v1 registration](https://osf.io/t4c92/overview). Its original title, finite-matter-order construction and timestamp are preserved as v1 provenance, not attributed to the later v4.1 results.
 
@@ -56,7 +64,7 @@ See [Source Law](docs/17_provenance_typed_source_law.md) for the current scope a
 
 **Canonical record:** [Radiative-stability backbone — 10.5281/zenodo.18144371](https://doi.org/10.5281/zenodo.18144371)
 
-**Boundary:** Historical GR-exact landing/backbone record. Its local Einstein-form equation survives; cite the published RAPS paper for the current conditional theorem and Source Law v4.1 for its additional source/input rule and conditional quantum implementation.
+**Boundary:** Historical GR-exact landing/backbone record. Its local Einstein-form equation survives. Cite RAPS 2650015 for the conditional theorem and RAPS 2650020 for the conditional quantum implementation of the supplied rule.
 
 ## Programme-level CCP synthesis claim
 

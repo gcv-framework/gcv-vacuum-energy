@@ -2,7 +2,7 @@
 
 ## Published record
 
-- **Title:** Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability
+- **Title:** Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability
 - **Author:** Germund Johansson
 - **Journal:** Reports in Advances of Physical Sciences
 - **Volume / article / year:** 10, 2650015 (2026)
@@ -26,14 +26,14 @@ The article does not derive a microscopic realization satisfying every admissibi
 
 ## Relation to other records
 
-- [Source Law v4.1](17_provenance_typed_source_law.md) is a separate preprint on quantum implementation and compatibility under additional supplied premises. It does not replace this article or redefine H04.
+- [Conditional quantum compatibility](17_provenance_typed_source_law.md), [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209), studies a supplied rule in perturbative gravity. It leaves this article’s H04 unchanged. For the September edition see [v4.1.0](https://doi.org/10.5281/zenodo.22687033).
 - [Governance Bridge](01_governance_bridge.md) preserves the earlier architecture and priority trail. Its Zenodo DOI is not the DOI of this journal article.
 - The [July Programme Status Note](18_programme_status_note.md) classifies the earlier programme records. The present page updates the publication reference.
 
 ## Citation
 
 ```text
-Johansson, G. (2026). Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability. Reports in Advances of Physical Sciences, 10, 2650015. https://doi.org/10.1142/S2424942426500155
+Johansson, G. (2026). Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability. Reports in Advances of Physical Sciences, 10, 2650015. https://doi.org/10.1142/S2424942426500155
 ```
 
 Use the publisher DOI when citing the published theorem. Use each historical DOI only for the corresponding historical work or version.

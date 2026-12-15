@@ -1,6 +1,6 @@
 # Governance Bridge Law
 
-> **Current navigation — 30 September 2026:** Historical/supporting architecture and priority record. For the separate published local theorem use [Source Assignment](19_source_assignment.md); for the additional source/input rule and current quantum implementation use [Source Law v4.1](17_provenance_typed_source_law.md). The [July classification](18_programme_status_note.md) remains unchanged.
+> **Current navigation — 15 December 2026:** Historical/supporting architecture and priority record. For the separate published local theorem use [Source Assignment](19_source_assignment.md); for the additional source/input rule and current quantum implementation use [the quantum compatibility article](17_provenance_typed_source_law.md). The [July classification](18_programme_status_note.md) remains unchanged.
 
 ## Role
 

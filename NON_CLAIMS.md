@@ -2,7 +2,7 @@
 
 This file lists common overstatements to avoid.
 
-Earlier-record classification follows the [GCV Programme Status and Supersession Note](https://doi.org/10.5281/zenodo.21671960), dated 29 July 2026. Current source scope combines the [published Source Assignment article](docs/19_source_assignment.md) and [Source Law v4.1](docs/17_provenance_typed_source_law.md), as summarized in [CURRENT_STATUS.md](CURRENT_STATUS.md).
+Earlier-record classification follows the [GCV Programme Status and Supersession Note](https://doi.org/10.5281/zenodo.21671960), dated 29 July 2026. Current source scope combines the [published Source Assignment article](docs/19_source_assignment.md) and [published quantum compatibility article](docs/17_provenance_typed_source_law.md), as summarized in [CURRENT_STATUS.md](CURRENT_STATUS.md).
 
 ## GCV does not claim
 
@@ -10,13 +10,13 @@ Earlier-record classification follows the [GCV Programme Status and Supersession
 - that the Governance Route / Gate Architecture note replaces the Governance Bridge Law;
 - that the Governance Route / Gate Architecture note replaces the CCP synthesis;
 - that the Governance Bridge Law or Governance Route record proves the stricter fixed-physical-branch no-transfer condition;
-- that the provenance-typed source law is peer reviewed, derived from a known parent Ward identity, or a complete UV/quantum-gravity completion;
+- that peer review extends to all earlier versions or the wider programme, or that a Ward identity derives the physical source rule or a complete theory of quantum gravity
 - that the original v1 “all-order” title dates or characterizes every later result; v4.1 states conditional local compatibility at each separately fixed finite loop and EFT order, not convergence, arbitrary-bundle interacting measures, general physical-boundary/null/corner gluing or nonperturbative closure;
 - that finite normalization alone derives the source selector or creates an observable difference from ordinary EFT at matched renormalized inputs;
 - that Source Law cancels independent gravitational or genuinely mixed vacuum contributions, or that its scalar–graviton example is a complete multiloop Standard-Model calculation;
 - that an equal-offset daughter comparison establishes a distinct calibrated local phase response after matching the physical parent;
 - that the published Source-Assignment theorem derives independent fixed `K_phys` or strict fixed-`K_phys` no-transfer;
-- that the source-law preprint determines the observed value or sign of `Lambda_eff` or validates application-specific downstream records;
+- that either article determines the observed value or sign of `Lambda_eff` or validates downstream applications
 - that Governance-UV v1.2.0 / CFI Section 6.2 remains the accepted GCV radiative-stability foundation or PB0-PB2 response anchor;
 - that GCV currently provides a unique UV completion;
 - that GCV currently provides a unique continuous first-principles value of Λ;
@@ -47,7 +47,7 @@ Earlier-record classification follows the [GCV Programme Status and Supersession
 ## Correct framing
 
 - The published RAPS Source Assignment article, [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155), is the conditional H01-H04 local source-split theorem.
-- Source Law v4.1, [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033), is the current preprint on conditional local quantum implementation and compatibility under a supplied fixed-reference source/input rule and independent geometric data. It includes scoped perturbative-gravity results; the finite normalization is equivalent to ordinary EFT at matched inputs.
+- The published quantum study, [10.1142/S2424942426500209](https://doi.org/10.1142/S2424942426500209), treats a prescribed input rule. Its two-loop calculation concerns a scalar coupled to gravity. The [v4.1.0 preprint](https://doi.org/10.5281/zenodo.22687033) remains separately citable.
 - The Governance Bridge Law is a historical/supporting source-assignment architecture and priority record.
 - The Governance Route / Gate Architecture note is a historical organizational route ledger; it does not establish current closure of all downstream gates.
 - The GR-exact backbone is a historical local-equation/backbone record; its Einstein-form landing survives.

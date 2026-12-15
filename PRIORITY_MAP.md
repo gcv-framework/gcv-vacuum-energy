@@ -18,13 +18,13 @@ Priority timestamp and priority tier do not imply current scientific endorsement
 
 ### Published RAPS Source Assignment
 
-- Title: **Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability**
+- Title: **Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability**
 - Status: published in *Reports in Advances of Physical Sciences* 10, 2650015 (2026)
 - Published online: 2026-09-19
 - Publisher DOI: [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155)
 - Purpose: conditional H01-H04 local source-split theorem; distinct from the earlier Governance Bridge record.
 
-### Source Law — first disclosure and current version
+### Source Law — first disclosure, preprint and journal article
 
 - Priority tier: Critical
 - Concept DOI: [10.5281/zenodo.21590692](https://doi.org/10.5281/zenodo.21590692)
@@ -33,9 +33,10 @@ Priority timestamp and priority tier do not imply current scientific endorsement
 - First public date: **2026-07-26**
 - Original OSF project: [pvhyz](https://osf.io/pvhyz/overview)
 - Original frozen OSF registration: [t4c92](https://osf.io/t4c92/overview)
-- Current version DOI v4.1.0: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) (2026)
-- Current title: **Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity**
-- Purpose: preserve the original disclosure and direct readers to the current conditional quantum implementation.
+- Published quantum compatibility paper: [Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity](https://doi.org/10.1142/S2424942426500209), RAPS 10, 2650020 (2026)
+- Preprint DOI v4.1.0: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033) (10 September 2026)
+- Preprint title: **Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity**
+- The journal version has its own scope, title and supplement. Its results retain their own publication history.
 - Boundary: the original timestamp applies to v1's content. Later v4.1 calculations, proof repairs and corrected comparisons are attributed to v4.1, not backdated to July. The v1 registration is not a registration of v4.1.
 
 ### Governance Bridge Law

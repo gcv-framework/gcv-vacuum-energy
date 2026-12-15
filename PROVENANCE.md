@@ -18,12 +18,12 @@ Priority and preservation status are not the same as current scientific status. 
 - Concept DOI: [10.5281/zenodo.21671959](https://doi.org/10.5281/zenodo.21671959)
 - Version DOI v1.0.0: [10.5281/zenodo.21671960](https://doi.org/10.5281/zenodo.21671960)
 - Status date: 2026-07-29
-- Role: dated 29 July 2026 classification and supersession record for earlier work; September source developments have their own records.
+- Role: dated 29 July 2026 classification and supersession record for earlier work. Later results have their own records.
 - Boundary: reports no new scientific result; does not alter an earlier file, DOI, version lineage, original publication date, or frozen OSF registration.
 
 ## Published RAPS Source Assignment
 
-- Title: **Exact vacuum zero modes in compact top-form sectors: source assignment and radiative stability**
+- Title: **Exact Vacuum Zero Modes in Compact Top-Form Sectors: Source Assignment and Radiative Stability**
 - Status: published in *Reports in Advances of Physical Sciences* 10, 2650015 (2026)
 - Published online: 2026-09-19
 - Publisher DOI: [10.1142/S2424942426500155](https://doi.org/10.1142/S2424942426500155)
@@ -32,14 +32,20 @@ Priority and preservation status are not the same as current scientific status. 
 
 The historical Governance Bridge DOI remains a distinct work and priority record; it is not the publisher DOI of this article.
 
-## Source Law — current v4.1
+## Published conditional quantum compatibility
 
-- Current title: **Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity**
+Germund Johansson, [Vacuum Source Assignment and Conditional Quantum Compatibility in Perturbative Gravity](https://doi.org/10.1142/S2424942426500209), *Reports in Advances of Physical Sciences* **10**, 2650020 (2026).
+
+[Publisher supplement](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209) · [S1 (PDF)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm01.pdf) · [Calculation code (ZIP)](https://www.worldscientific.com/doi/suppl/10.1142/S2424942426500209/suppl_file/s2424942426500209_sm02.zip)
+
+## Earlier Source Law preprint · v4.1.0
+
+- Preprint title: **Vacuum source assignment and quantum compatibility in the Standard Model with perturbative gravity**
 - Status: author preprint v4.1.0 (2026)
-- Current version DOI: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033)
+- Preprint version DOI: [10.5281/zenodo.22687033](https://doi.org/10.5281/zenodo.22687033)
 - Concept DOI: [10.5281/zenodo.21590692](https://doi.org/10.5281/zenodo.21590692)
 - Website: [Source Law](https://johansson.digital/additional-papers/provenance-typed-source-law)
-- Current record: main manuscript, S1, sources and reproducibility programs with recorded outputs.
+- The September manuscript, S1 and calculation package belong to this version.
 - Scope: conditional local quantum implementation at separately fixed finite loop/EFT orders; supplied reference/source rule and independent geometric data, retained gravity/mixed contributions, matched-input EFT equivalence. See [Source Law](docs/17_provenance_typed_source_law.md).
 
 ## Source Law — original v1 provenance
